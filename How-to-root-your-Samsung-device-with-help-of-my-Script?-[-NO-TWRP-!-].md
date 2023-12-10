@@ -45,4 +45,13 @@
 
 ### For devices without a ramdisk : https://topjohnwu.github.io/Magisk/install.html#magisk-in-recovery
 
+### ⚠️ Escaping from VBMETA error message :
+
+01. Search in google "How to enter download mode in your_device_name", and note down the key combinations.
+02. Connect your phone to pc.
+03. Press and hold vol down and power buttons for 7 secs.
+04. Once the screen went black, press keys to enter the download mode immediately within 1ms 😅
+
+The device should reboot into the download mode without any red warns. Then you can flash whatever you want.
+
 Written by [@SamsungTweaks](https://t.me/SamsungTweaks)
