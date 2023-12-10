@@ -2,7 +2,7 @@
 
 ### Patching Process
 
-01. First, download the "required files for Magisk" using my script. (Located in your Google drive > output)
+01. First, download the "required files for Magisk" using my [script](https://github.com/ravindu644/Scamsung). (Located in your Google drive > output)
 02. Extract the ZIP and copy the TAR to your desktop.
 03. Copy the extracted TAR to your phone's internal storage.
 04. [Download and Install the Latest Magisk APK from here.](https://github.com/topjohnwu/Magisk/releases)
