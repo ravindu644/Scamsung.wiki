@@ -13,17 +13,36 @@
 07. Now choose the TAR file in your storage and Magisk will patch the TAR for the root.
 08. The Patched file is located in the "Downloads" folder in your storage. So, Kindly copy that "Magisk_patched_xxxx.tar" to your PC.
 
-### Bootloader Unlocking Process.
+### Bootloader Unlocking Process -Old phones like J and Old A series.
 01. Open settings > about phone > software information and tap the build number for 7 times.
 02. Once developer options are enabled, simply go to the developer options and Tick "OEM Unlocking" and "USB Debugging".
-03. [Download SDK Platform from here](https://developer.android.com/tools/releases/platform-tools), Extract the downloaded zip, and open CMD there.
-04. Type ``` adb devices ``` and allow the prompt appeared in your phone. (make sure you plugged the phone to pc)
-05. Then type ``` adb reboot download ``` to put the device to the download mode.
-06. Read the notes in the download mode. 
-07. To unlock the bootloader, press and hold volume up key for seconds and press volume key for once to confirm.
-- This will wipe your device completely.
-08. When your device is booted, **You must connect to a mobile network and setup the phone normally. No need to add accounts.**
-09. Enable USB debugging again and put the device to the download mode > press "volume up key" to enter the download mode.
+
+## 💥 Download mode key combinations.
+01. Phones with a bixby button :
+- Power off the phone.
+- Press and hold both volume down and bixby key > plug to your pc while holding the keys.
+
+02. Phones with a home button
+- Turn off the phone.
+- Press and hold Volume Down + Home + Power button together for a few seconds.
+
+03. Normal phones 😌.
+- Turn off the phone.
+- Press and hole both volume keys while connecting to the pc. 
+<hr>
+
+### Bootloader Unlocking Process - New Devices.
+
+01. Make sure OEM Unlock and USB debugging is ON in developer settings.
+02. Turn off the phone.
+03.  Enter the Download mode.
+04. Long press vol up, then confirm you want to unlock bootloader (this is needed one time only)
+
+* Please be aware all your data will be erased including internal storage and phone will reboot!!
+
+05. Let the phone boot normally, you must connect to internet >  pass the setup and turn on developer options and make sure OEM Unlock is enabled and greyed out in order to unlock RMM ;)
+
+06. Enable USB debugging again and put the device to the download mode > press "volume up key" to enter the download mode.
 10. Once you entered the download mode, you will see a logo called "Downloading".
 
 ### Flashing/Rooting Process.
