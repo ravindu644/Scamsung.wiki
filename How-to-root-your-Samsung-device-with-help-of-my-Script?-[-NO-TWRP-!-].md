@@ -28,7 +28,7 @@
 
 03. Normal phones 😌.
 - Turn off the phone.
-- Press and hole both volume keys while connecting to the pc. 
+- Press and hold both volume keys while connecting to the pc. 
 <hr>
 
 ### Bootloader Unlocking Process - New Devices.
